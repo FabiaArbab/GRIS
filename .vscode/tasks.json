@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Frontend (dist)",
+      "type": "shell",
+      "command": "npm run build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Start PHP + SQL Server Backend (Port 8000)",
+      "type": "shell",
+      "command": "php -S localhost:8000 php-backend/router.php",
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

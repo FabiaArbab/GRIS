@@ -1,0 +1,6 @@
+{
+  "name": "Global Route & Intelligence System (GRIS)",
+  "description": "3D dynamic global route intelligence platform with real-time traffic monitoring, interactive nodes, MySQL relational schema, and secure Java serverless backend architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
